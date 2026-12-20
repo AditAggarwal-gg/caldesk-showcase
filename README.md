@@ -13,18 +13,15 @@ Calibration labs receive most of their work by email. Requests arrive as free te
 ## How it works
 
 ```mermaid
-flowchart LR
-    A[Customer email] --> B[Read email<br/>and attachments]
-    B --> C[Match items to<br/>the price list]
-    C --> D{Anything<br/>unclear?}
+flowchart TD
+    A[Customer email] --> B[Read email and attachments]
+    B --> C[Match items to the price list]
+    C --> D{Anything unclear?}
     D -- Yes --> E[Person checks]
-    D -- No --> F[Quote ready]
+    D -- No --> F[Quote sent]
     E --> F
-    F --> G[Approve<br/>and send]
-    G --> H[Order]
-    H --> I[Schedule]
-    I --> J[Certificate]
-    J --> K[Invoice]
+    F --> G[Order and scheduling]
+    G --> H[Certificate and invoice]
 ```
 
 A lab can require approval on every quote, or let quotes that pass all the checks go out automatically.
